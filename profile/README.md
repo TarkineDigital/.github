@@ -15,7 +15,7 @@ We build clean, professional websites that help local businesses look their best
 
 ### Get in touch
 
-[tarkinedigital.com](https://www.tarkinedigital.com) · hello@tarkinedigital.com
+[tarkinedigital.com](https://www.tarkinedigital.com) · mitch@tarkinedigital.com
 
 ---
 
